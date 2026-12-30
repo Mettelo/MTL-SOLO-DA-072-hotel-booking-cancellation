@@ -1,0 +1,3 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Cancel flag 0/1, eligible rows reconcile, canceled <= bookings, 0–100 rates, spot-check five rows including band boundaries",,,NOT_RUN,
+T2,"never use reservation_status as a predictor or pretend canceled booking value is realized revenue.",,,NOT_RUN,
